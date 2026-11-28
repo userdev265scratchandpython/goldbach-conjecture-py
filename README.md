@@ -1,4 +1,4 @@
-# Goldback's conjecture, but in Python
+# Goldbach's conjecture, but in Python
 As the name suggests, this is a small utility to test Goldbach's Conjecture in python.
 
 ## Licensing.

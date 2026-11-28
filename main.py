@@ -84,7 +84,7 @@ if (inp % 2) == 0:
 else:
     print("Odd number. Chances of a solution are lower.")
 
-# warn if a value is too high, configure treshhold here. :)
+# warn if a value is too high, configure treshhold here.
 if inp >= 100000:
     print("Your value is VERY high. It may take a while to find a solution or tell you if there are none.")
 
@@ -92,10 +92,10 @@ if inp >= 100000:
 foundvals = []
 continuel = True
 
-# big boost by delaying output. :)
+# big boost by delaying output.
 vals = ""
 
-# calculate. :)
+# calculate.
 if inp <= 2:
     print("Your value is too low. Please try an higher non-negative value.")
 else:
